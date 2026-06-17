@@ -43,8 +43,8 @@ const EditPhaseModal: React.FC<EditPhaseModalProps> = ({ phase, isOpen, onClose,
 
                 <header className={`sticky top-0 z-10 p-6 border-b border-slate-100 flex items-center justify-between ${formData.color}`}>
                     <div>
-                        <h2 className="text-xl font-bold text-slate-800">Editing: {formData.name}</h2>
-                        <p className="text-sm text-slate-600">Update the information for this stage.</p>
+                        <h2 className="text-xl font-bold text-slate-800">Editando: {formData.name}</h2>
+                        <p className="text-sm text-slate-600">Actualiza la información de esta etapa.</p>
                     </div>
                     <button onClick={onClose} className="p-2 bg-white/50 rounded-full hover:bg-white text-slate-500 hover:text-red-500 transition-colors">
                         <X size={20} />
@@ -56,7 +56,7 @@ const EditPhaseModal: React.FC<EditPhaseModalProps> = ({ phase, isOpen, onClose,
                     {/* Basic Info */}
                     <div className="space-y-4">
                         <div>
-                            <label className="block text-sm font-medium text-slate-700 mb-1">Description</label>
+                            <label className="block text-sm font-medium text-slate-700 mb-1">Descripción</label>
                             <input
                                 type="text"
                                 value={formData.description}
@@ -66,10 +66,61 @@ const EditPhaseModal: React.FC<EditPhaseModalProps> = ({ phase, isOpen, onClose,
                         </div>
                     </div>
 
+                    {/* New Fields Section */}
+                    <div className="bg-gradient-to-br from-brand-50 to-purple-50 p-5 rounded-xl border-2 border-brand-200">
+                        <h3 className="font-bold text-brand-900 mb-4 flex items-center gap-2 text-lg">
+                            ✨ Campos Clave del Cliente
+                        </h3>
+
+                        <div className="space-y-4">
+                            {/* El Síntoma */}
+                            <div>
+                                <label className="block text-sm font-semibold text-slate-700 mb-1.5 flex items-center gap-2">
+                                    <span className="text-rose-500">❤️</span> El Síntoma
+                                </label>
+                                <textarea
+                                    value={formData.symptom}
+                                    onChange={(e) => handleChange('symptom', e.target.value)}
+                                    placeholder="¿Qué siente o piensa el cliente en este momento?"
+                                    className="w-full px-4 py-3 rounded-lg border border-brand-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition-all bg-white"
+                                    rows={2}
+                                />
+                            </div>
+
+                            {/* El Canal */}
+                            <div>
+                                <label className="block text-sm font-semibold text-slate-700 mb-1.5 flex items-center gap-2">
+                                    <span className="text-blue-500">📍</span> El Canal
+                                </label>
+                                <textarea
+                                    value={formData.channel}
+                                    onChange={(e) => handleChange('channel', e.target.value)}
+                                    placeholder="¿Dónde nos va a encontrar por primera vez?"
+                                    className="w-full px-4 py-3 rounded-lg border border-brand-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition-all bg-white"
+                                    rows={2}
+                                />
+                            </div>
+
+                            {/* La Promesa */}
+                            <div>
+                                <label className="block text-sm font-semibold text-slate-700 mb-1.5 flex items-center gap-2">
+                                    <span className="text-amber-500">⭐</span> La Promesa
+                                </label>
+                                <textarea
+                                    value={formData.promise}
+                                    onChange={(e) => handleChange('promise', e.target.value)}
+                                    placeholder="¿Qué información útil le daremos para que nos recuerde?"
+                                    className="w-full px-4 py-3 rounded-lg border border-brand-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none transition-all bg-white"
+                                    rows={2}
+                                />
+                            </div>
+                        </div>
+                    </div>
+
                     {/* Goals */}
                     <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
                         <h3 className="font-semibold text-slate-800 mb-3 flex items-center gap-2">
-                            Customer Goals
+                            Objetivos del Cliente
                         </h3>
                         <div className="space-y-2">
                             {formData.customerGoals.map((goal, idx) => (
@@ -88,7 +139,7 @@ const EditPhaseModal: React.FC<EditPhaseModalProps> = ({ phase, isOpen, onClose,
 
                     {/* Metrics */}
                     <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
-                        <h3 className="font-semibold text-slate-800 mb-3">Key Metrics</h3>
+                        <h3 className="font-semibold text-slate-800 mb-3">Métricas Clave</h3>
                         <div className="space-y-2">
                             {formData.keyMetrics.map((metric, idx) => (
                                 <input
@@ -104,7 +155,7 @@ const EditPhaseModal: React.FC<EditPhaseModalProps> = ({ phase, isOpen, onClose,
 
                     {/* Opportunities */}
                     <div className="bg-amber-50 p-4 rounded-xl border border-amber-200">
-                        <h3 className="font-semibold text-amber-900 mb-3">Opportunities</h3>
+                        <h3 className="font-semibold text-amber-900 mb-3">Oportunidades</h3>
                         <div className="space-y-2">
                             {formData.opportunities.map((opp, idx) => (
                                 <textarea
@@ -126,7 +177,7 @@ const EditPhaseModal: React.FC<EditPhaseModalProps> = ({ phase, isOpen, onClose,
                         onClick={onClose}
                         className="px-5 py-2.5 rounded-xl font-medium text-slate-600 hover:bg-slate-100 transition-colors"
                     >
-                        Cancel
+                        Cancelar
                     </button>
                     <button
                         type="button"
@@ -134,7 +185,7 @@ const EditPhaseModal: React.FC<EditPhaseModalProps> = ({ phase, isOpen, onClose,
                         className="px-5 py-2.5 rounded-xl font-medium text-white bg-brand-600 hover:bg-brand-700 shadow-lg shadow-brand-500/30 flex items-center gap-2 transition-all"
                     >
                         <Save size={18} />
-                        Save Changes
+                        Guardar Cambios
                     </button>
                 </footer>
 

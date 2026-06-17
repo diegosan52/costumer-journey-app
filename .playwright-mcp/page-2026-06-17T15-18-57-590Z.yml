@@ -1,0 +1,390 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - button "Vista Mapa" [ref=e5] [cursor=pointer]:
+      - img [ref=e6]
+      - text: Vista Mapa
+    - button "Vista Pipeline" [ref=e11] [cursor=pointer]:
+      - img [ref=e12]
+      - text: Vista Pipeline
+  - generic [ref=e14]:
+    - banner [ref=e15]:
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - img "D-Mente Digital" [ref=e22]
+          - generic [ref=e24]:
+            - heading "D-Mente Digital" [level=1] [ref=e25]
+            - paragraph [ref=e26]: Ingeniería de Comunidad & Revisión Analítica
+        - generic [ref=e28]:
+          - generic [ref=e29]:
+            - img [ref=e30]
+            - text: Strategic Flow
+          - heading "Customer Pipeline" [level=2] [ref=e32]
+    - generic [ref=e33]:
+      - button "Mover hacia la izquierda" [ref=e34] [cursor=pointer]:
+        - img [ref=e35]
+      - button "Mover hacia la derecha" [ref=e37] [cursor=pointer]:
+        - img [ref=e38]
+      - generic [ref=e41]:
+        - generic [ref=e42]:
+          - generic [ref=e45]:
+            - generic [ref=e46]:
+              - generic [ref=e47]:
+                - generic [ref=e48]: "1"
+                - heading "CONCIENCIA + CAPTACIÓN" [level=3] [ref=e49]
+              - button [ref=e50] [cursor=pointer]:
+                - img [ref=e51]
+            - generic [ref=e53]:
+              - generic [ref=e54]:
+                - generic [ref=e55]:
+                  - img [ref=e56]
+                  - generic [ref=e58]: El Síntoma
+                - paragraph [ref=e59]: "\"Descubro una marca interesante, pero no estoy listo para comprar. Necesito más información y confianza.\""
+              - generic [ref=e60]:
+                - generic [ref=e61]:
+                  - generic [ref=e62]:
+                    - img [ref=e63]
+                    - generic [ref=e66]: Canal
+                  - paragraph [ref=e67]: Redes sociales, Google, recomendaciones. Landing Pages con Lead Magnets (tests, guías, plantillas gratuitas).
+                - generic [ref=e68]:
+                  - generic [ref=e69]:
+                    - img [ref=e70]
+                    - generic [ref=e72]: Promesa
+                  - paragraph [ref=e73]: Algo de valor inmediato a cambio de mis datos. Inicio de una relación educativa, no invasiva.
+              - img [ref=e77]
+              - generic [ref=e79]:
+                - generic [ref=e80]:
+                  - img [ref=e81]
+                  - generic [ref=e85]: Hitos del Cliente
+                - generic [ref=e86]:
+                  - generic [ref=e87]: Descarga lead magnet (test, guía, plantilla)
+                  - generic [ref=e88]: Se suscribe al newsletter
+                  - generic [ref=e89]: Se une a lista de WhatsApp
+                  - generic [ref=e90]: Recibe contenido de bienvenida
+              - generic [ref=e91]:
+                - generic [ref=e92]:
+                  - generic [ref=e93]:
+                    - img [ref=e94]
+                    - generic [ref=e96]: Kpis
+                  - img [ref=e97]
+                - generic [ref=e100]:
+                  - generic [ref=e103]: Tasa de conversión de lead magnet
+                  - generic [ref=e106]: Suscriptores de email
+                  - generic [ref=e109]: Contactos de WhatsApp
+                  - generic [ref=e112]: Tasa de apertura de emails
+                  - generic [ref=e115]: Engagement en secuencia de bienvenida
+          - img [ref=e118]
+        - generic [ref=e121]:
+          - generic [ref=e125]:
+            - generic [ref=e126]:
+              - generic [ref=e127]:
+                - generic [ref=e128]: "2"
+                - heading "CONSIDERACIÓN" [level=3] [ref=e129]
+              - button [ref=e130] [cursor=pointer]:
+                - img [ref=e131]
+            - generic [ref=e133]:
+              - generic [ref=e134]:
+                - generic [ref=e135]:
+                  - img [ref=e136]
+                  - generic [ref=e138]: El Síntoma
+                - paragraph [ref=e139]: "\"He identificado varias opciones, pero necesito evaluar cuál se adapta mejor a mis necesidades específicas.\""
+              - generic [ref=e140]:
+                - generic [ref=e141]:
+                  - generic [ref=e142]:
+                    - img [ref=e143]
+                    - generic [ref=e146]: Canal
+                  - paragraph [ref=e147]: Sitio web corporativo, emails de seguimiento, llamadas con el equipo de ventas, demostraciones.
+                - generic [ref=e148]:
+                  - generic [ref=e149]:
+                    - img [ref=e150]
+                    - generic [ref=e152]: Promesa
+                  - paragraph [ref=e153]: Información detallada sobre características, beneficios, precios y casos de éxito que faciliten la comparación.
+              - img [ref=e157]
+              - generic [ref=e159]:
+                - generic [ref=e160]:
+                  - img [ref=e161]
+                  - generic [ref=e165]: Hitos del Cliente
+                - generic [ref=e166]:
+                  - generic [ref=e167]: Solicita información / Precios
+                  - generic [ref=e168]: Evaluación de necesidades
+                  - generic [ref=e169]: Presentación de ventas
+                  - generic [ref=e170]: Compara competidores
+              - generic [ref=e171]:
+                - generic [ref=e172]:
+                  - generic [ref=e173]:
+                    - img [ref=e174]
+                    - generic [ref=e176]: Kpis
+                  - img [ref=e177]
+                - generic [ref=e180]:
+                  - generic [ref=e183]: Leads
+                  - generic [ref=e186]: Etapas de oportunidad
+                  - generic [ref=e189]: Engagement del sitio web
+          - img [ref=e192]
+        - generic [ref=e195]:
+          - generic [ref=e199]:
+            - generic [ref=e200]:
+              - generic [ref=e201]:
+                - generic [ref=e202]: "3"
+                - heading "CONVERSIÓN" [level=3] [ref=e203]
+              - button [ref=e204] [cursor=pointer]:
+                - img [ref=e205]
+            - generic [ref=e207]:
+              - generic [ref=e208]:
+                - generic [ref=e209]:
+                  - img [ref=e210]
+                  - generic [ref=e212]: El Síntoma
+                - paragraph [ref=e213]: "\"Estoy listo para comprar/agendar, pero necesito que el proceso sea simple y profesional.\""
+              - generic [ref=e214]:
+                - generic [ref=e215]:
+                  - generic [ref=e216]:
+                    - img [ref=e217]
+                    - generic [ref=e220]: Canal
+                  - paragraph [ref=e221]: Email de confirmación automático, WhatsApp para soporte inmediato, página de pago/agenda.
+                - generic [ref=e222]:
+                  - generic [ref=e223]:
+                    - img [ref=e224]
+                    - generic [ref=e226]: Promesa
+                  - paragraph [ref=e227]: Confirmación instantánea, instrucciones claras y soporte disponible para cualquier duda.
+              - img [ref=e231]
+              - generic [ref=e233]:
+                - generic [ref=e234]:
+                  - img [ref=e235]
+                  - generic [ref=e239]: Hitos del Cliente
+                - generic [ref=e240]:
+                  - generic [ref=e241]: Realiza la compra o agenda cita
+                  - generic [ref=e242]: Recibe confirmación inmediata
+                  - generic [ref=e243]: Obtiene instrucciones de uso/preparación
+                  - generic [ref=e244]: Tiene acceso a soporte directo
+              - generic [ref=e245]:
+                - generic [ref=e246]:
+                  - generic [ref=e247]:
+                    - img [ref=e248]
+                    - generic [ref=e250]: Kpis
+                  - img [ref=e251]
+                - generic [ref=e254]:
+                  - generic [ref=e257]: Tasa de conversión
+                  - generic [ref=e260]: Tiempo de respuesta a consultas
+                  - generic [ref=e263]: Tasa de abandono de carrito
+                  - generic [ref=e266]: Satisfacción post-compra inmediata
+          - img [ref=e269]
+        - generic [ref=e272]:
+          - generic [ref=e276]:
+            - generic [ref=e277]:
+              - generic [ref=e278]:
+                - generic [ref=e279]: "4"
+                - heading "LEALTAD" [level=3] [ref=e280]
+              - button [ref=e281] [cursor=pointer]:
+                - img [ref=e282]
+            - generic [ref=e284]:
+              - generic [ref=e285]:
+                - generic [ref=e286]:
+                  - img [ref=e287]
+                  - generic [ref=e289]: El Síntoma
+                - paragraph [ref=e290]: "\"Ya compré/usé el servicio. Quiero sentir que la marca se preocupa por mí y que mi inversión sigue valiendo.\""
+              - generic [ref=e291]:
+                - generic [ref=e292]:
+                  - generic [ref=e293]:
+                    - img [ref=e294]
+                    - generic [ref=e297]: Canal
+                  - paragraph [ref=e298]: Email de seguimiento (24-48h post-compra), WhatsApp con tips y recordatorios, newsletters semanales.
+                - generic [ref=e299]:
+                  - generic [ref=e300]:
+                    - img [ref=e301]
+                    - generic [ref=e303]: Promesa
+                  - paragraph [ref=e304]: Seguimiento personalizado, contenido de valor continuo y ofertas exclusivas para clientes.
+              - img [ref=e308]
+              - generic [ref=e310]:
+                - generic [ref=e311]:
+                  - img [ref=e312]
+                  - generic [ref=e316]: Hitos del Cliente
+                - generic [ref=e317]:
+                  - generic [ref=e318]: Recibe seguimiento de satisfacción
+                  - generic [ref=e319]: Obtiene tips de uso/cuidado
+                  - generic [ref=e320]: Recibe recordatorios de mantenimiento
+                  - generic [ref=e321]: Accede a ofertas exclusivas
+              - generic [ref=e322]:
+                - generic [ref=e323]:
+                  - generic [ref=e324]:
+                    - img [ref=e325]
+                    - generic [ref=e327]: Kpis
+                  - img [ref=e328]
+                - generic [ref=e331]:
+                  - generic [ref=e334]: Tasa de respuesta a encuestas
+                  - generic [ref=e337]: Tasa de recompra
+                  - generic [ref=e340]: Valor de vida del cliente (LTV)
+                  - generic [ref=e343]: Engagement con contenido educativo
+          - img [ref=e346]
+        - generic [ref=e353]:
+          - generic [ref=e354]:
+            - generic [ref=e355]:
+              - generic [ref=e356]: "5"
+              - heading "PROMOCIÓN" [level=3] [ref=e357]
+            - button [ref=e358] [cursor=pointer]:
+              - img [ref=e359]
+          - generic [ref=e361]:
+            - generic [ref=e362]:
+              - generic [ref=e363]:
+                - img [ref=e364]
+                - generic [ref=e366]: El Síntoma
+              - paragraph [ref=e367]: "\"Estoy muy satisfecho. Si me incentivan correctamente, puedo recomendar a amigos y familiares.\""
+            - generic [ref=e368]:
+              - generic [ref=e369]:
+                - generic [ref=e370]:
+                  - img [ref=e371]
+                  - generic [ref=e374]: Canal
+                - paragraph [ref=e375]: WhatsApp con mensaje de referido, email con link de compartir, redes sociales.
+              - generic [ref=e376]:
+                - generic [ref=e377]:
+                  - img [ref=e378]
+                  - generic [ref=e380]: Promesa
+                - paragraph [ref=e381]: Beneficios para mí y para quien refiera. Reconocimiento como cliente VIP o embajador de marca.
+            - img [ref=e385]
+            - generic [ref=e387]:
+              - generic [ref=e388]:
+                - img [ref=e389]
+                - generic [ref=e393]: Hitos del Cliente
+              - generic [ref=e394]:
+                - generic [ref=e395]: Comparte link de referido por WhatsApp
+                - generic [ref=e396]: Publica testimonio en redes
+                - generic [ref=e397]: Refiere a amigos/familiares
+                - generic [ref=e398]: Obtiene descuento o beneficio
+            - generic [ref=e399]:
+              - generic [ref=e400]:
+                - generic [ref=e401]:
+                  - img [ref=e402]
+                  - generic [ref=e404]: Kpis
+                - img [ref=e405]
+              - generic [ref=e408]:
+                - generic [ref=e411]: Número de referidos generados
+                - generic [ref=e414]: Tasa de conversión de referidos
+                - generic [ref=e417]: NPS (Net Promoter Score)
+                - generic [ref=e420]: Testimonios y reseñas publicadas
+      - generic [ref=e421]:
+        - generic [ref=e422]:
+          - generic [ref=e424]:
+            - img [ref=e426]
+            - generic [ref=e428]:
+              - heading "Oportunidades de Mejora" [level=3] [ref=e429]
+              - paragraph [ref=e430]: Puntos de fricción a resolver por etapa
+          - generic [ref=e431]:
+            - generic [ref=e432]:
+              - heading "CONCIENCIA + CAPTACIÓN" [level=4] [ref=e433]: CONCIENCIA + CAPTACIÓN
+              - generic [ref=e435]:
+                - generic [ref=e436]: Implementar imán de prospectos efectivo
+                - generic [ref=e437]: Crear comunidad informada vía Email/WhatsApp
+                - generic [ref=e438]: Dejar de depender solo de algoritmos de redes sociales
+                - generic [ref=e439]: Iniciar Lead Nurturing (cultivo de relación)
+            - generic [ref=e440]:
+              - heading "CONSIDERACIÓN" [level=4] [ref=e441]: CONSIDERACIÓN
+              - generic [ref=e443]:
+                - generic [ref=e444]: Email segmentado por comportamiento con matriz competitiva
+                - generic [ref=e445]: Medios pagados de bajo embudo
+                - generic [ref=e446]: Encuesta de leads descalificados
+            - generic [ref=e447]:
+              - heading "CONVERSIÓN" [level=4] [ref=e448]: CONVERSIÓN
+              - generic [ref=e450]:
+                - generic [ref=e451]: Automatización de confirmaciones (profesionalismo)
+                - generic [ref=e452]: Recuperación de carritos abandonados vía Email/WhatsApp
+                - generic [ref=e453]: Seguimiento de presupuestos no cerrados
+                - generic [ref=e454]: Generar confianza con comunicación inmediata
+            - generic [ref=e455]:
+              - heading "LEALTAD" [level=4] [ref=e456]: LEALTAD
+              - generic [ref=e458]:
+                - generic [ref=e459]: Resolver problemas antes de que sean quejas
+                - generic [ref=e460]: "Upselling: Ofrecer productos/servicios complementarios"
+                - generic [ref=e461]: Recordatorios automáticos (chequeo anual, mantenimiento)
+                - generic [ref=e462]: Mantener marca presente sin vender constantemente
+            - generic [ref=e463]:
+              - heading "PROMOCIÓN" [level=4] [ref=e464]: PROMOCIÓN
+              - generic [ref=e466]:
+                - generic [ref=e467]: Activar promotores con incentivos claros
+                - generic [ref=e468]: Sistema de referidos por WhatsApp (fácil de compartir)
+                - generic [ref=e469]: Mostrar testimonios en web y redes
+                - generic [ref=e470]: Crear comunidad de clientes VIP con beneficios exclusivos
+        - generic [ref=e471]:
+          - generic [ref=e473]:
+            - img [ref=e475]
+            - generic [ref=e478]:
+              - heading "Kit de Recursos" [level=3] [ref=e479]
+              - paragraph [ref=e480]: Activos necesarios para cada punto de contacto
+          - generic [ref=e481]:
+            - generic [ref=e482]:
+              - heading "CONCIENCIA + CAPTACIÓN" [level=4] [ref=e483]: CONCIENCIA + CAPTACIÓN
+              - generic [ref=e485]:
+                - generic [ref=e486]:
+                  - img [ref=e487]
+                  - text: Lead Magnet (test visual, guía de salud, plantilla de costos)
+                - generic [ref=e489]:
+                  - img [ref=e490]
+                  - text: Secuencia de bienvenida por email (5-7 días)
+                - generic [ref=e492]:
+                  - img [ref=e493]
+                  - text: Mensajes de WhatsApp educativos
+                - generic [ref=e495]:
+                  - img [ref=e496]
+                  - text: Contenido de valor sin venta agresiva
+            - generic [ref=e498]:
+              - heading "CONSIDERACIÓN" [level=4] [ref=e499]: CONSIDERACIÓN
+              - generic [ref=e501]:
+                - generic [ref=e502]:
+                  - img [ref=e503]
+                  - text: Folletos de marketing, llamada de ventas
+                - generic [ref=e505]:
+                  - img [ref=e506]
+                  - text: Evaluación de necesidades
+                - generic [ref=e508]:
+                  - img [ref=e509]
+                  - text: Análisis de necesidades de integración
+                - generic [ref=e511]:
+                  - img [ref=e512]
+                  - text: Calculadora de ROI, FAQs
+            - generic [ref=e514]:
+              - heading "CONVERSIÓN" [level=4] [ref=e515]: CONVERSIÓN
+              - generic [ref=e517]:
+                - generic [ref=e518]:
+                  - img [ref=e519]
+                  - text: Email de confirmación y bienvenida
+                - generic [ref=e521]:
+                  - img [ref=e522]
+                  - text: Instrucciones de uso/cuidado del producto
+                - generic [ref=e524]:
+                  - img [ref=e525]
+                  - text: Mensaje de WhatsApp con detalles de cita/compra
+                - generic [ref=e527]:
+                  - img [ref=e528]
+                  - text: Seguimiento para carritos abandonados
+            - generic [ref=e530]:
+              - heading "LEALTAD" [level=4] [ref=e531]: LEALTAD
+              - generic [ref=e533]:
+                - generic [ref=e534]:
+                  - img [ref=e535]
+                  - text: Email de satisfacción (24-48h post-compra)
+                - generic [ref=e537]:
+                  - img [ref=e538]
+                  - text: Tips por WhatsApp (cuidado de lentes, recuperación, etc.)
+                - generic [ref=e540]:
+                  - img [ref=e541]
+                  - text: Newsletter semanal con contenido de comunidad
+                - generic [ref=e543]:
+                  - img [ref=e544]
+                  - text: Ofertas de venta cruzada (productos complementarios)
+            - generic [ref=e546]:
+              - heading "PROMOCIÓN" [level=4] [ref=e547]: PROMOCIÓN
+              - generic [ref=e549]:
+                - generic [ref=e550]:
+                  - img [ref=e551]
+                  - text: "Mensaje de WhatsApp: \"Comparte con un amigo y ambos reciben [beneficio]\""
+                - generic [ref=e553]:
+                  - img [ref=e554]
+                  - text: Email con link de referido personalizado
+                - generic [ref=e556]:
+                  - img [ref=e557]
+                  - text: Plantillas para compartir en redes sociales
+                - generic [ref=e559]:
+                  - img [ref=e560]
+                  - text: Programa de embajadores de marca
+      - contentinfo [ref=e562]:
+        - generic [ref=e563]:
+          - img "D-Mente Digital" [ref=e566]
+          - generic [ref=e567]:
+            - paragraph [ref=e568]: Arquitectura Digital por D-Mente Digital
+            - paragraph [ref=e569]: Optimizando la experiencia del usuario y construyendo ecosistemas digitales de alto rendimiento.
